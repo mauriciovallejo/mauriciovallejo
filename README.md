@@ -15,7 +15,7 @@ My work bridges neuroscience, data science, and engineering to
 develop technologies for understanding brain activity and improving
 neurological and psychiatric outcomes.
 
-## ⚡🧠 **Electrophysiology         💻 Signal processsing         💹 Data Science**
+## 🧠 **Electrophysiology         💻 Signal processsing         💹 Data Science     🔃Neuromodulation   🔄Closed Loop**
 
 ## Research & Engineering Focus
 
